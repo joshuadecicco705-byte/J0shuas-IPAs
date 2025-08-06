@@ -1,0 +1,36 @@
+{
+  "name": "J0shua’s IPAs",
+  "subtitle": "HELLOOOOO!1!1!1!1!",
+  "description": "I’ll either get ipas of games that already exist or maybe make my own game (probs once in a blue moon lol)",
+  "iconURL": "https://i.imgur.com/lffROlM.png",
+  "website": "https://altstudio.app/J0shua",
+  "patreonURL": "https://patreon.com/altstudio",
+  "tintColor": "#ff0092",
+  "featuredApps": [],
+  "headerURL": "https://i.imgur.com/lzPsHtK.png",
+  "apps": [
+    {
+      "name": "Deltarune",
+      "bundleIdentifier": "com.jockeholm.undertale",
+      "marketplaceID": "",
+      "developerName": "Example Developer",
+      "subtitle": "DELTARUNEEEEE",
+      "localizedDescription": "Unfortunately I can’t find a version with chapters 3 and 4 so here u go ",
+      "iconURL": "https://i.imgur.com/D4IbP1Q.png",
+      "tintColor": "#7f7f7f",
+      "category": "games",
+      "screenshots": [],
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMainNibFile": "MainWindow-iPhone",
+          "NSMainNibFile~ipad": "MainWindow",
+          "NSMainNibFile~iphone": "MainWindow-iPhone"
+        }
+      },
+      "patreon": {}
+    }
+  ],
+  "news": []
+}
